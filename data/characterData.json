@@ -70,8 +70,8 @@
     "element": "Quantum",
     "path": "Harmony",
     "rarity": 5,
-    "firstBanner": "ZZZ Collab",
-    "collab": true
+    "firstBanner": "4.8",
+    "fullPatch": true
   },
   "AVENTURINE": {
     "name": "Aventurine",
@@ -191,8 +191,8 @@
     "element": "Ice",
     "path": "Destruction",
     "rarity": 5,
-    "firstBanner": "ZZZ Collab",
-    "collab": true
+    "firstBanner": "4.8",
+    "fullPatch": true
   },
   "EVANESCIA": {
     "name": "Evanescia",
