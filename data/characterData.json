@@ -222,6 +222,13 @@
     "rarity": 5,
     "firstBanner": "v2.3"
   },
+  "FIREFLY_AFTERFLARE": {
+    "name": "Firefly Afterflare",
+    "element": "Fire",
+    "path": "Finality",
+    "rarity": 5,
+    "firstBanner": "v5.0"
+  },
   "FU_XUAN": {
     "name": "Fu Xuan",
     "element": "Quantum",
@@ -278,6 +285,13 @@
     "path": "Erudition",
     "rarity": 4,
     "firstBanner": "Story"
+  },
+  "HEARTHLORN": {
+    "name": "Hearthlorn",
+    "element": "Physical",
+    "path": "Harmony",
+    "rarity": 5,
+    "firstBanner": "v5.0"
   },
   "HIMEKO": {
     "name": "Himeko",
@@ -609,6 +623,13 @@
     "name": "Trailblazer",
     "element": "Lightning",
     "path": "Elation",
+    "rarity": 5,
+    "firstBanner": "Story"
+  },
+  "TRAILBLAZER_FINALITY": {
+    "name": "Trailblazer",
+    "element": "Wind",
+    "path": "Finality",
     "rarity": 5,
     "firstBanner": "Story"
   },
